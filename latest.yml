@@ -1,8 +1,8 @@
-version: 2.0.2
+version: 2.0.3
 files:
-  - url: GO Menu POS Billing Setup 2.0.2.exe
-    sha512: O/AxnlvrugR3mnzM4Cg7b52tcEokURqO4xmnJJdVCJhG+/SROgKik85oFdydwfhQi6WlWnz5VbaxV9gFor0V1Q==
-    size: 5492203
-path: GO Menu POS Billing Setup 2.0.2.exe
-sha512: O/AxnlvrugR3mnzM4Cg7b52tcEokURqO4xmnJJdVCJhG+/SROgKik85oFdydwfhQi6WlWnz5VbaxV9gFor0V1Q==
-releaseDate: '2026-12-07T11:14:33.510Z'
+  - url: GO Menu Restaurant POS Setup 2.0.3.exe
+    sha512: VCQ3pYq7PFXwgWsEsG7D4suHzdiZrdIFUrh5ZXJ2dChLf96d/hngtvaO3CSCN5kkU2o2ZxxPRYo2VPS9KyqQJQ==
+    size: 5630272
+path: GO Menu Restaurant POS Setup 2.0.3.exe
+sha512: VCQ3pYq7PFXwgWsEsG7D4suHzdiZrdIFUrh5ZXJ2dChLf96d/hngtvaO3CSCN5kkU2o2ZxxPRYo2VPS9KyqQJQ==
+releaseDate: '2026-12-20T09:41:18.290Z'
