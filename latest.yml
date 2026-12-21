@@ -1,8 +1,8 @@
-version: 2.0.4
+version: 2.0.5
 files:
-  - url: GO Menu Restaurant POS Setup 2.0.4.exe
-    sha512: X47DgHbiXQfnuOM7ZV8DD+RXzMe7AwSSUqOkqkxcuznDX5nPIRBTFQrjTitxJeb2HtOSnRzd9JCxs0+6mekh4A==
-    size: 5636352
-path: GO Menu Restaurant POS Setup 2.0.4.exe
-sha512: X47DgHbiXQfnuOM7ZV8DD+RXzMe7AwSSUqOkqkxcuznDX5nPIRBTFQrjTitxJeb2HtOSnRzd9JCxs0+6mekh4A==
-releaseDate: '2026-12-20T11:28:34.851Z'
+  - url: GO Menu Restaurant POS Setup 2.0.5.exe
+    sha512: nurpnGU2/BSpwoPhLri4yVAp7X4fo0z4rQFfFD0vqD5MuDoKtRh7d4+mArQZFAm4LsvCch9ueFtv7MdVNjW6UA==
+    size: 5636472
+path: GO Menu Restaurant POS Setup 2.0.5.exe
+sha512: nurpnGU2/BSpwoPhLri4yVAp7X4fo0z4rQFfFD0vqD5MuDoKtRh7d4+mArQZFAm4LsvCch9ueFtv7MdVNjW6UA==
+releaseDate: '2026-12-21T11:30:08.256Z'
